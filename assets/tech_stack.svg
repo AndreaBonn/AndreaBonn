@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="100%">
-  <rect width="880" height="520" rx="10" fill="#0d1117"/>
-  <rect x="1" y="1" width="878" height="518" rx="9" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 556" width="100%">
+  <rect width="880" height="556" rx="10" fill="#0d1117"/>
+  <rect x="1" y="1" width="878" height="554" rx="9" fill="none" stroke="#30363d" stroke-width="1.5"/>
   <rect x="1" y="1" width="878" height="26" rx="9" fill="#1c2128"/>
   <rect x="1" y="18" width="878" height="9" fill="#1c2128"/>
   <line x1="1" y1="27" x2="879" y2="27" stroke="#30363d" stroke-width="1"/>
@@ -9,90 +9,92 @@
   <text x="440" y="19" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" letter-spacing="4" font-weight="bold">TECH STACK</text>
   <text x="24" y="56" font-family="monospace" font-size="12" fill="#3fb950" letter-spacing="2" font-weight="bold">LANGUAGES</text>
   <line x1="24" y1="62" x2="856" y2="62" stroke="#3fb950" stroke-width="0.5" opacity="0.3"/>
-  <rect x="41" y="66" width="127" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="104" y="85" text-anchor="middle" font-family="monospace" font-size="16" fill="#3fb950" font-weight="bold">JavaScript</text>
-  <rect x="176" y="66" width="76" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="214" y="84" text-anchor="middle" font-family="monospace" font-size="13" fill="#3fb950" font-weight="normal">Python</text>
-  <rect x="260" y="66" width="96" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="308" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">TypeScript</text>
-  <rect x="364" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="391" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">HTML</text>
-  <rect x="427" y="66" width="48" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="451" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">CSS</text>
-  <rect x="483" y="66" width="62" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="514" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Shell</text>
-  <rect x="553" y="66" width="96" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="601" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">PowerShell</text>
-  <rect x="657" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="684" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Make</text>
-  <rect x="720" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="747" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Roff</text>
-  <rect x="783" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
-  <text x="810" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Mako</text>
-  <text x="24" y="136" font-family="monospace" font-size="12" fill="#388bfd" letter-spacing="2" font-weight="bold">FRAMEWORK</text>
-  <line x1="24" y1="142" x2="856" y2="142" stroke="#388bfd" stroke-width="0.5" opacity="0.3"/>
-  <rect x="48" y="146" width="77" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="86" y="165" text-anchor="middle" font-family="monospace" font-size="16" fill="#388bfd" font-weight="bold">React</text>
-  <rect x="133" y="146" width="82" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="174" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Pydantic</text>
-  <rect x="223" y="146" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="260" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">FastAPI</text>
-  <rect x="306" y="146" width="55" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="333" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Vite</text>
-  <rect x="369" y="146" width="62" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="400" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Flask</text>
-  <rect x="439" y="146" width="137" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="507" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Telegram Bot API</text>
-  <rect x="584" y="146" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="621" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Zustand</text>
-  <rect x="667" y="146" width="109" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="721" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Tailwind CSS</text>
-  <rect x="784" y="146" width="48" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="808" y="163" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Zod</text>
-  <rect x="326" y="182" width="62" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="357" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">HTTPX</text>
-  <rect x="396" y="182" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="433" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Uvicorn</text>
-  <rect x="479" y="182" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
-  <text x="516" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">aiohttp</text>
-  <text x="24" y="252" font-family="monospace" font-size="12" fill="#e6861a" letter-spacing="2" font-weight="bold">AI / ML</text>
-  <line x1="24" y1="258" x2="856" y2="258" stroke="#e6861a" stroke-width="0.5" opacity="0.3"/>
-  <rect x="129" y="262" width="87" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="172" y="281" text-anchor="middle" font-family="monospace" font-size="16" fill="#e6861a" font-weight="bold">Pillow</text>
-  <rect x="224" y="262" width="71" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="259" y="280" text-anchor="middle" font-family="monospace" font-size="14" fill="#e6861a" font-weight="bold">NumPy</text>
-  <rect x="303" y="262" width="57" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="331" y="280" text-anchor="middle" font-family="monospace" font-size="12" fill="#e6861a" font-weight="normal">YOLO</text>
-  <rect x="368" y="262" width="72" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="404" y="280" text-anchor="middle" font-family="monospace" font-size="12" fill="#e6861a" font-weight="normal">OpenCV</text>
-  <rect x="448" y="262" width="41" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="468" y="279" text-anchor="middle" font-family="monospace" font-size="11" fill="#e6861a" font-weight="normal">AI</text>
-  <rect x="497" y="262" width="130" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="562" y="279" text-anchor="middle" font-family="monospace" font-size="11" fill="#e6861a" font-weight="normal">Computer Vision</text>
-  <rect x="635" y="262" width="116" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
-  <text x="693" y="279" text-anchor="middle" font-family="monospace" font-size="11" fill="#e6861a" font-weight="normal">Deep Learning</text>
-  <text x="24" y="332" font-family="monospace" font-size="12" fill="#bc8cff" letter-spacing="2" font-weight="bold">DATABASE</text>
-  <line x1="24" y1="338" x2="856" y2="338" stroke="#bc8cff" stroke-width="0.5" opacity="0.3"/>
-  <rect x="386" y="342" width="107" height="28" rx="14" fill="#2a1a3a" stroke="#bc8cff" stroke-width="0.8" opacity="0.9"/>
-  <text x="439" y="361" text-anchor="middle" font-family="monospace" font-size="16" fill="#bc8cff" font-weight="bold">Firebase</text>
-  <text x="24" y="412" font-family="monospace" font-size="12" fill="#8b949e" letter-spacing="2" font-weight="bold">TOOLS</text>
-  <line x1="24" y1="418" x2="856" y2="418" stroke="#8b949e" stroke-width="0.5" opacity="0.3"/>
-  <rect x="64" y="422" width="57" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="92" y="441" text-anchor="middle" font-family="monospace" font-size="16" fill="#8b949e" font-weight="bold">Git</text>
-  <rect x="129" y="422" width="149" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="203" y="440" text-anchor="middle" font-family="monospace" font-size="14" fill="#8b949e" font-weight="bold">GitHub Actions</text>
-  <rect x="286" y="422" width="72" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="322" y="440" text-anchor="middle" font-family="monospace" font-size="12" fill="#8b949e" font-weight="normal">ESLint</text>
-  <rect x="366" y="422" width="82" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="407" y="439" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Requests</text>
-  <rect x="456" y="422" width="68" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="490" y="439" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Docker</text>
-  <rect x="532" y="422" width="116" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="590" y="439" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">BeautifulSoup</text>
-  <rect x="656" y="422" width="96" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="704" y="439" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Playwright</text>
-  <rect x="760" y="422" width="55" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="787" y="439" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Jest</text>
-  <rect x="406" y="458" width="68" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
-  <text x="440" y="475" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Pytest</text>
+  <rect x="35" y="66" width="127" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="98" y="85" text-anchor="middle" font-family="monospace" font-size="16" fill="#3fb950" font-weight="bold">JavaScript</text>
+  <rect x="170" y="66" width="76" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="208" y="84" text-anchor="middle" font-family="monospace" font-size="13" fill="#3fb950" font-weight="normal">Python</text>
+  <rect x="254" y="66" width="96" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="302" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">TypeScript</text>
+  <rect x="358" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="385" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">HTML</text>
+  <rect x="421" y="66" width="48" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="445" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">CSS</text>
+  <rect x="477" y="66" width="62" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="508" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Shell</text>
+  <rect x="547" y="66" width="68" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="581" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Kotlin</text>
+  <rect x="623" y="66" width="96" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="671" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">PowerShell</text>
+  <rect x="727" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="754" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Make</text>
+  <rect x="790" y="66" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="817" y="83" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Roff</text>
+  <rect x="412" y="102" width="55" height="28" rx="14" fill="#1a3a2a" stroke="#3fb950" stroke-width="0.8" opacity="0.9"/>
+  <text x="439" y="119" text-anchor="middle" font-family="monospace" font-size="11" fill="#3fb950" font-weight="normal">Mako</text>
+  <text x="24" y="172" font-family="monospace" font-size="12" fill="#388bfd" letter-spacing="2" font-weight="bold">FRAMEWORK</text>
+  <line x1="24" y1="178" x2="856" y2="178" stroke="#388bfd" stroke-width="0.5" opacity="0.3"/>
+  <rect x="48" y="182" width="77" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="86" y="201" text-anchor="middle" font-family="monospace" font-size="16" fill="#388bfd" font-weight="bold">React</text>
+  <rect x="133" y="182" width="82" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="174" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Pydantic</text>
+  <rect x="223" y="182" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="260" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">FastAPI</text>
+  <rect x="306" y="182" width="55" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="333" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Vite</text>
+  <rect x="369" y="182" width="62" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="400" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Flask</text>
+  <rect x="439" y="182" width="137" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="507" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Telegram Bot API</text>
+  <rect x="584" y="182" width="109" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="638" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Tailwind CSS</text>
+  <rect x="701" y="182" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="738" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Zustand</text>
+  <rect x="784" y="182" width="48" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="808" y="199" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Zod</text>
+  <rect x="326" y="218" width="62" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="357" y="235" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">HTTPX</text>
+  <rect x="396" y="218" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="433" y="235" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">Uvicorn</text>
+  <rect x="479" y="218" width="75" height="28" rx="14" fill="#1a2a3a" stroke="#388bfd" stroke-width="0.8" opacity="0.9"/>
+  <text x="516" y="235" text-anchor="middle" font-family="monospace" font-size="11" fill="#388bfd" font-weight="normal">aiohttp</text>
+  <text x="24" y="288" font-family="monospace" font-size="12" fill="#e6861a" letter-spacing="2" font-weight="bold">AI / ML</text>
+  <line x1="24" y1="294" x2="856" y2="294" stroke="#e6861a" stroke-width="0.5" opacity="0.3"/>
+  <rect x="129" y="298" width="87" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="172" y="317" text-anchor="middle" font-family="monospace" font-size="16" fill="#e6861a" font-weight="bold">Pillow</text>
+  <rect x="224" y="298" width="71" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="259" y="316" text-anchor="middle" font-family="monospace" font-size="14" fill="#e6861a" font-weight="bold">NumPy</text>
+  <rect x="303" y="298" width="57" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="331" y="316" text-anchor="middle" font-family="monospace" font-size="12" fill="#e6861a" font-weight="normal">YOLO</text>
+  <rect x="368" y="298" width="72" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="404" y="316" text-anchor="middle" font-family="monospace" font-size="12" fill="#e6861a" font-weight="normal">OpenCV</text>
+  <rect x="448" y="298" width="41" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="468" y="315" text-anchor="middle" font-family="monospace" font-size="11" fill="#e6861a" font-weight="normal">AI</text>
+  <rect x="497" y="298" width="130" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="562" y="315" text-anchor="middle" font-family="monospace" font-size="11" fill="#e6861a" font-weight="normal">Computer Vision</text>
+  <rect x="635" y="298" width="116" height="28" rx="14" fill="#3a2a1a" stroke="#e6861a" stroke-width="0.8" opacity="0.9"/>
+  <text x="693" y="315" text-anchor="middle" font-family="monospace" font-size="11" fill="#e6861a" font-weight="normal">Deep Learning</text>
+  <text x="24" y="368" font-family="monospace" font-size="12" fill="#bc8cff" letter-spacing="2" font-weight="bold">DATABASE</text>
+  <line x1="24" y1="374" x2="856" y2="374" stroke="#bc8cff" stroke-width="0.5" opacity="0.3"/>
+  <rect x="386" y="378" width="107" height="28" rx="14" fill="#2a1a3a" stroke="#bc8cff" stroke-width="0.8" opacity="0.9"/>
+  <text x="439" y="397" text-anchor="middle" font-family="monospace" font-size="16" fill="#bc8cff" font-weight="bold">Firebase</text>
+  <text x="24" y="448" font-family="monospace" font-size="12" fill="#8b949e" letter-spacing="2" font-weight="bold">TOOLS</text>
+  <line x1="24" y1="454" x2="856" y2="454" stroke="#8b949e" stroke-width="0.5" opacity="0.3"/>
+  <rect x="64" y="458" width="57" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="92" y="477" text-anchor="middle" font-family="monospace" font-size="16" fill="#8b949e" font-weight="bold">Git</text>
+  <rect x="129" y="458" width="149" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="203" y="476" text-anchor="middle" font-family="monospace" font-size="14" fill="#8b949e" font-weight="bold">GitHub Actions</text>
+  <rect x="286" y="458" width="72" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="322" y="476" text-anchor="middle" font-family="monospace" font-size="12" fill="#8b949e" font-weight="normal">ESLint</text>
+  <rect x="366" y="458" width="82" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="407" y="475" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Requests</text>
+  <rect x="456" y="458" width="68" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="490" y="475" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Docker</text>
+  <rect x="532" y="458" width="116" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="590" y="475" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">BeautifulSoup</text>
+  <rect x="656" y="458" width="96" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="704" y="475" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Playwright</text>
+  <rect x="760" y="458" width="55" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="787" y="475" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Jest</text>
+  <rect x="406" y="494" width="68" height="28" rx="14" fill="#1c2128" stroke="#8b949e" stroke-width="0.8" opacity="0.9"/>
+  <text x="440" y="511" text-anchor="middle" font-family="monospace" font-size="11" fill="#8b949e" font-weight="normal">Pytest</text>
 </svg>
