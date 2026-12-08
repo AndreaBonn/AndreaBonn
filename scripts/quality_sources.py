@@ -52,6 +52,7 @@ QUALITY_SOURCES: dict[str, QualitySource] = {
     "PlotMark": QualitySource(tests=2580, coverage=99.92),
     "meteo-e-spiagge": QualitySource(tests=692, coverage=92.3),
     "card-quiver-by-bonn": QualitySource(tests=1558, coverage=98.0),
+    "ShiftBook": QualitySource(tests=1961, coverage=97.0),
     "LifeTrackByBonn": QualitySource(tests=5636, coverage=95.8),
     "RoomMatesByBonn": QualitySource(tests=3006, coverage=87.6),
     "my-team-ai-config-hub": QualitySource(tests=244, coverage=99.57),
