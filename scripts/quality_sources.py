@@ -58,6 +58,7 @@ QUALITY_SOURCES: dict[str, QualitySource] = {
     "my-team-ai-config-hub": QualitySource(tests=244, coverage=99.57),
     "impara-italiano": endpoint("impara-italiano"),
     "lerne-deutsch": endpoint("lerne-deutsch"),
+    "fip-emulatore-referto-elettronico": endpoint("fip-emulatore-referto-elettronico"),
     # Browser Extensions
     "web-article-summarizer-chrome": endpoint("web-article-summarizer-chrome"),
     "web-article-summarizer-firefox": endpoint("web-article-summarizer-firefox"),
