@@ -1,11 +1,7 @@
 {
-  "last_komarev": 1347,
-  "total": 1347,
+  "last_komarev": 1348,
+  "total": 1348,
   "history": [
-    {
-      "date": "2026-12-03",
-      "views": 6
-    },
     {
       "date": "2026-12-04",
       "views": 3
@@ -52,6 +48,10 @@
     },
     {
       "date": "2026-12-17",
+      "views": 1
+    },
+    {
+      "date": "2026-12-18",
       "views": 1
     }
   ]
