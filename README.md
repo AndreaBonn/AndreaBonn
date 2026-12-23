@@ -65,6 +65,7 @@ https://github.com/user-attachments/assets/f482cfb9-64a1-4463-878a-b78e3b8ae95e
 | Project | What it does | Tests&nbsp;·&nbsp;Coverage | Stars |
 | ------- | ------------ |:--------------------------:|:-----:|
 | [**AutoGPS**](https://github.com/AndreaBonn/AutoGPS-by-Bonn)               | Auto-start GPS in car via Bluetooth/Android Auto. No cloud, no tracking | ![Tests and coverage](./assets/quality/AutoGPS-by-Bonn.svg) | ![Stars](./assets/stars/AutoGPS-by-Bonn.svg) |
+| [**Terminal Launcher**](https://github.com/AndreaBonn/terminal-android-launcher) | Android Home app that looks like a terminal: type part of an app name and it opens. Numbered tappable lists, ghost-text completion, calls and messages from the prompt, widgets, themes, voice input. Text only, no INTERNET permission. Kotlin + Jetpack Compose | ![Tests and coverage](./assets/quality/terminal-android-launcher.svg) | ![Stars](./assets/stars/terminal-android-launcher.svg) |
 
 ---
 

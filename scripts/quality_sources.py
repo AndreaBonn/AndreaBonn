@@ -67,6 +67,7 @@ QUALITY_SOURCES: dict[str, QualitySource] = {
     "dipendenti-in-cloud-notifier": endpoint("dipendenti-in-cloud-notifier"),
     # Mobile / Android
     "AutoGPS-by-Bonn": QualitySource(tests=299, coverage=93.9),
+    "terminal-android-launcher": endpoint("terminal-android-launcher"),
     # Desktop, CLI & TUI
     "command-quiver": endpoint("command-quiver"),
     "sysbar": endpoint("sysbar"),
